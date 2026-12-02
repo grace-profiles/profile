@@ -1,3 +1,29 @@
+=== 2024.2.1
+
+link:{github}/releases/tag/v2024.2.1[release notes]
+
+🛠 Improvements
+
+* Add release notes for 2024.2.1
+* Update README
+* Update guides
+* Update skeleton and keep it clean link:{github}/issues/83[#83]
+* Update the profiles' description and urls in HELP.md link:{github}/issues/81[#81]
+* Update commands to migrate to the new destination dir link:{github}/issues/79[#79]
+* Replace deprecated `buildDir` variable in build.gradle link:{github}/issues/77[#77]
+* Update skeleton: upgrade to Gradle 8.14.8 link:{github}/issues/72[#72]
+
+🚀 Dependency Upgrades
+
+* Upgrade to Grace 2024.2.0 link:{github}/issues/75[#75]
+* Upgrade to Gradle 8.14.8 link:{github}/issues/71[#71]
+* Upgrade to Gradle 8.14.6 link:{github}/issues/70[#70]
+
+⚙️ Tasks
+
+* Release v2024.2.1
+* Next development version: 2024.2.1-SNAPSHOT
+
 === 2024.2.0
 
 link:{github}/releases/tag/v2024.2.0[release notes]

@@ -5,7 +5,7 @@ Example: grace create-creator-command Controller controllers'''
     argument name: 'Command Name', description: 'The name of the Command', required: true
     argument name: 'Target Directory', description: 'The target directory', required: true
     argument name: 'Convention', description: 'The convention to use for file names, defaults to command name', required: false
-    flag name: 'force', description: 'Whether to overwrite existing files'
+    flag name: 'force', type: 'boolean', description: 'Whether to overwrite existing files', required: false
 }
 
 if (args) {

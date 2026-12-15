@@ -2,7 +2,7 @@ description('Creates a new Command that invokes Gradle for the profile') {
     usage 'grace create-gradle-command [Command Name]'
     argument name: 'Command Name', description: 'The name of the command', required: true
     argument name: 'Task Name', description: 'The name of Gradle the task', required: true
-    flag name: 'force', description: 'Whether to overwrite existing files'
+    flag name: 'force', type: 'boolean', description: 'Whether to overwrite existing files', required: false
 }
 
 if (args) {

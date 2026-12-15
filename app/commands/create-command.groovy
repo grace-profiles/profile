@@ -1,7 +1,7 @@
 description('Creates a new Command for the profile') {
     usage 'grace create-command [Command Name]'
     argument name: 'Command Name', description: 'The name of the Command', required: true
-    flag name: 'force', description: 'Whether to overwrite existing files'
+    flag name: 'force', type: 'boolean', description: 'Whether to overwrite existing files', required: false
 }
 
 if (args) {
